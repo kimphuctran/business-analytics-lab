@@ -6,7 +6,13 @@ An interactive, browser-based laboratory accompanying the Business Analytics cou
 
 ## Launch the laboratory
 
-Open `index.html` in any modern browser (no server or external dependencies). The GitHub Pages version will be available when Pages deployment is enabled.
+Open `index.html` in any modern browser (no server or external dependencies). **[Launch the interactive lab on GitHub Pages](https://kimphuctran.github.io/business-analytics-lab/)**. Alternatively, download the repository or the standalone HTML and open it offline.
+
+## Interface preview
+
+![Retail performance simulation](assets/performance.jpg)
+
+[Demand forecasting screenshot](assets/forecasting.jpg) · [Inventory simulation screenshot](assets/inventory.jpg) · [Mobile screenshot](assets/mobile.jpg)
 
 ## Practical sessions
 
@@ -22,3 +28,9 @@ Open `index.html` in any modern browser (no server or external dependencies). Th
 Every lab includes a scenario, adjustable assumptions, recomputed metrics, visualization, interpretation, discussion questions and CSV export. See `docs/student-guide.md` for suggested exercises and formulas. All records are synthetic teaching data; no real customer, company or student records are included.
 
 Instructor: **Kim-Phuc Tran**, Maître de Conférences HDR, ENSAIT – Université de Lille.
+
+## Reproducibility and validation
+
+Run `node tests/models.test.js` (Node.js 18+). Models have deterministic seeds where relevant. The initial browser smoke test exercised all six lab tabs, parameter updates, reset, CSV downloads, and a 390px mobile viewport with no JavaScript page errors. Screenshots are from the running HTML, not mockups.
+
+The labs are a supplementary course companion; no formal hours or assessment structure are implied. The models are intentionally simplified and all results are illustrative.
