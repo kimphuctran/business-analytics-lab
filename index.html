@@ -20,7 +20,7 @@ html:not([lang="en"]) .metric .value{font-size:clamp(18px,1.8vw,25px)}
 </style>
 </head>
 <body>
-<label class="kpt-picker"><span>Language</span><select><option lang="en" value="en">English</option><option lang="fr" value="fr">Français</option><option lang="vi" value="vi">Tiếng Việt</option><option lang="nl" value="nl">Nederlands</option></select></label>
+<label class="kpt-picker"><span>Language</span><select><option lang="en" value="en">English</option><option lang="fr" value="fr">Français</option><option lang="nl" value="nl">Nederlands</option><option lang="vi" value="vi">Tiếng Việt</option></select></label>
 <div class="app">
 <aside class="sidebar"><div class="brand"><div class="brandmark" aria-hidden="true">BA</div><div><b>Business Analytics</b><small>Interactive teaching lab</small></div></div><div><p class="nav-label">Practical sessions</p><nav class="nav" id="nav" aria-label="Labs"></nav></div><div class="course"><b>Kim-Phuc Tran, HDR</b><br>ENSAIT – Université de Lille<br>France<br><a href="https://sites.google.com/view/kim-phuc-tran" target="_blank" rel="noopener">Academic website ↗</a></div></aside>
 <main class="main">
@@ -315,12 +315,9 @@ labs.forEach((l,i)=>{const b=document.createElement("button");b.innerHTML='<span
     "No supplier meets the minimum quality constraint. Do not select solely on score; review the supplier pool or requirement with a responsible decision-maker.": ["Aucun fournisseur ne respecte le seuil de qualité. Ne vous fiez pas uniquement au score. Réexaminez la liste ou le seuil avec le responsable.", "Không bên nào đạt chất lượng tối thiểu. Không chọn chỉ dựa vào điểm. Cùng người có trách nhiệm xem lại danh sách hoặc yêu cầu.", "Geen leverancier haalt de minimumkwaliteit. Kies niet alleen op score. Bespreek de kandidaten of de eis met de verantwoordelijke."],
     "The policy fulfills #% of requested units. It misses an illustrative #% service target. Compare multiple seeds and balance cost with service.": ["La stratégie satisfait # % des unités demandées et manque l’objectif indicatif de # %. Comparez plusieurs graines et arbitrez entre coût et service.", "Chính sách đáp ứng #% số lượng yêu cầu, chưa đạt mục tiêu minh họa #%. So sánh nhiều hạt giống và cân bằng chi phí với dịch vụ.", "De strategie levert #% van de gevraagde stuks en mist het voorbeelddoel van #%. Vergelijk meerdere startwaarden en weeg kosten af tegen service."]
   };
-  const preference = 'kpt-lab-language';
   const requested = new URL(location.href).searchParams.get('lang');
-  let saved;
-  try { saved = localStorage.getItem(preference); } catch {}
   const languages = Object.keys(names);
-  let language = [requested, saved, 'en'].find(id => languages.includes(id));
+  let language = languages.includes(requested) ? requested : 'en';
   const picker = document.querySelector('.kpt-picker select');
   const label = document.querySelector('.kpt-picker span');
   function choose() {
@@ -331,7 +328,6 @@ labs.forEach((l,i)=>{const b=document.createElement("button");b.innerHTML='<span
   }
   picker.addEventListener('change', () => {
     language = picker.value;
-    try { localStorage.setItem(preference, language); } catch {}
     try {
       const url = new URL(location.href);
       url.searchParams.set('lang', language);
