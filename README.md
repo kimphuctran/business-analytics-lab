@@ -1,5 +1,7 @@
 # Business Analytics Lab
 
+**English** · [Français](README.fr.md) · [Nederlands](README.nl.md) · [Tiếng Việt](README.vi.md)
+
 **Course:** Business Analytics (BA) • **Instructor:** Kim-Phuc Tran • **Institution:** ENSAIT – Université de Lille, France
 
 An interactive, browser-based laboratory accompanying the Business Analytics course. Students connect descriptive, predictive and prescriptive analytics with evidence-based managerial decisions in textile, fashion retail and industrial supply-chain contexts.
