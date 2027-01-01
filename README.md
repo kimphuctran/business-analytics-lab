@@ -46,3 +46,9 @@ Instructor: **Kim-Phuc Tran**, Maître de Conférences HDR, ENSAIT – Universit
 Run `node tests/models.test.js` (Node.js 18+). Models have deterministic seeds where relevant. The initial browser smoke test exercised all six lab tabs, parameter updates, reset, CSV downloads, and a 390px mobile viewport with no JavaScript page errors. Screenshots are from the running HTML, not mockups.
 
 The labs are a supplementary course companion; no formal hours or assessment structure are implied. The models are intentionally simplified and all results are illustrative.
+
+## Project history
+
+My teaching and research in 2016–2023 shaped the way I teach pricing decisions. In 2026–2027, I prepared and shared this lab so students could change the price of a jacket and see why revenue and profit can move in opposite directions.
+
+— Kim Phuc Tran
