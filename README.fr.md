@@ -12,6 +12,16 @@ Les étudiants passent du diagnostic à la prévision puis à la décision à pa
 
 [Prévisions](assets/forecasting.jpg) · [Stocks](assets/inventory.jpg) · [Version mobile](assets/mobile.jpg)
 
+## Peut-on gagner plus en réalisant moins de chiffre d’affaires ?
+
+Une boutique vend 1 000 vestes à 80 € pièce. Si elle passe à 90 €, combien de ventes peut-elle perdre sans réduire son bénéfice ?
+
+[![Avec une élasticité de 1,8, le passage de 80 € à 90 € fait baisser le chiffre d’affaires simulé de 80 000 € à 72 806 €. Le bénéfice passe de 30 000 € à 30 066 €.](teaching-figures/price-margin.fr.svg)](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/?lang=fr#price-margin)
+
+Dans « Prix et valeur », réglez l’élasticité sur 1,8 puis sur 0,6. Observez comment la réaction des clients modifie le bénéfice.
+
+[Voir la figure](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/?lang=fr#price-margin) · [Faire l’exercice](https://kimphuctran.github.io/business-analytics-lab/?lang=fr)
+
 ## Six ateliers
 
 | Thème | Décision | Méthode |

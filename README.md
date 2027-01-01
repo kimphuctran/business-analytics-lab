@@ -10,6 +10,16 @@ An interactive, browser-based laboratory accompanying the Business Analytics cou
 
 Open `index.html` in any modern browser (no server or external dependencies). **[Launch the interactive lab on GitHub Pages](https://kimphuctran.github.io/business-analytics-lab/)**. Alternatively, download the repository or the standalone HTML and open it offline.
 
+## Can revenue fall while profit rises?
+
+A shop sells 1,000 jackets at €80 each. If it raises the price to €90, how many sales can it afford to lose?
+
+[![At an elasticity of 1.8, raising the price from €80 to €90 cuts simulated revenue from €80,000 to €72,806 while profit edges up from €30,000 to €30,066.](teaching-figures/price-margin.svg)](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/?lang=en#price-margin)
+
+Open Pricing & value. Set elasticity to 1.8, then try 0.6. Watch how customers’ response changes the profit.
+
+[View the figure](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/?lang=en#price-margin) · [Try the exercise](https://kimphuctran.github.io/business-analytics-lab/?lang=en)
+
 ## Interface preview
 
 ![Retail performance simulation](assets/performance.jpg)

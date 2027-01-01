@@ -12,6 +12,16 @@ Studenten gebruiken beschrijvende, voorspellende en voorschrijvende analyses bij
 
 [Prognoses](assets/forecasting.jpg) · [Voorraad](assets/inventory.jpg) · [Mobiele weergave](assets/mobile.jpg)
 
+## Kan de winst stijgen als de omzet daalt?
+
+Een winkel verkoopt 1.000 jassen voor € 80 per stuk. Hoeveel minder jassen mag de winkel verkopen bij een prijs van € 90 om evenveel winst te maken?
+
+[![Bij een elasticiteit van 1,8 daalt de gesimuleerde omzet van € 80.000 naar € 72.806 als de prijs van € 80 naar € 90 gaat. De winst stijgt van € 30.000 naar € 30.066.](teaching-figures/price-margin.nl.svg)](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/?lang=nl#price-margin)
+
+Open ‘Prijs en waarde’. Zet de elasticiteit op 1,8 en daarna op 0,6. Bekijk hoe de reactie van klanten de winst beïnvloedt.
+
+[Bekijk de figuur](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/?lang=nl#price-margin) · [Probeer de oefening](https://kimphuctran.github.io/business-analytics-lab/?lang=nl)
+
 ## Zes practica
 
 | Thema | Beslissing | Methode |

@@ -12,6 +12,16 @@ Sinh viên kết hợp phân tích mô tả, dự báo và đề xuất hành đ
 
 [Dự báo](assets/forecasting.jpg) · [Tồn kho](assets/inventory.jpg) · [Giao diện di động](assets/mobile.jpg)
 
+## Doanh thu giảm mà lợi nhuận vẫn tăng được không?
+
+Một cửa hàng bán được 1.000 áo khoác với giá 80 € mỗi chiếc. Nếu tăng giá lên 90 €, cửa hàng có thể bán ít đi bao nhiêu chiếc mà lợi nhuận vẫn không giảm?
+
+[![Trong mô phỏng với độ co giãn 1,8, khi giá tăng từ 80 € lên 90 €, doanh thu giảm từ 80.000 € xuống 72.806 € nhưng lợi nhuận tăng từ 30.000 € lên 30.066 €.](teaching-figures/price-margin.vi.svg)](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/?lang=vi#price-margin)
+
+Mở mục “Giá và giá trị”. Đặt độ co giãn của cầu ở mức 1,8 rồi thử 0,6 để xem phản ứng của khách hàng ảnh hưởng đến lợi nhuận ra sao.
+
+[Xem hình](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/?lang=vi#price-margin) · [Thử làm bài](https://kimphuctran.github.io/business-analytics-lab/?lang=vi)
+
 ## Sáu bài thực hành
 
 | Chủ đề | Câu hỏi quản trị | Phương pháp |
